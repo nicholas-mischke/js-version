@@ -1,0 +1,5 @@
+{
+  "presets": ["@babel/preset-env"]
+  // Used to allow decorators in Node.js
+  //   "plugins": [["@babel/plugin-proposal-decorators", { "version": "2023-11" }]]
+}
